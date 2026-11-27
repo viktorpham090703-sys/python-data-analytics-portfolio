@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.ipynb~
+
+# macOS
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Raw and local-only data
+/data/raw/
+/data/local_only/
+/data/interim/
+/data/processed/
+
+# Temporary and backup files
+*backup*.ipynb
+Untitled.ipynb
+*.bak
+*.log
+
+# Generated models and outputs
+/models/
+/outputs/
+
+# Local pre-deployment notebook backups
+*.pre-deploy-backup.ipynb
+
+# Local checksum inventory for unbundled Day 7 data outputs
+/docs/day7/day7_artifact_checksums.csv

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use or reference this portfolio, please cite it as follows. For the underlying supply-chain data, cite the original Mendeley Data record separately."
+title: "Python Data Analytics Portfolio: Supply Chain Demand Forecasting and Inventory Optimization"
+authors:
+  - family-names: "Pham"
+    given-names: "Hoang Anh"
+version: 1.0.0
+date-released: 2026-11-27
+repository-code: "https://github.com/viktorpham090703-sys/python-data-analytics-portfolio"
