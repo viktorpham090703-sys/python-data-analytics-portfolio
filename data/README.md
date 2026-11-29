@@ -1,5 +1,14 @@
 # Data Governance and Local Data Preparation
 
+This document showcases the data provenance, local data
+arrangement, privacy rules, and publication limits of this study.
+
+For data quality check, exploratory data analysis, forecasting,
+predictive modeling, and stock management, the repository employs
+the dataset provided by DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS.
+
+The raw source file and derived data rows are purposefully not included
+in the public repository.
 ## 1. Data Provenance
 
 ### 1.1 Source dataset
