@@ -293,7 +293,7 @@ On Windows PowerShell, activate the environment with:
 .venv\Scripts\Activate.ps1
 ```
 
-### 9.5 Prepare the dataset
+### 9.3 Prepare the dataset
 
 Download the dataset from the [Kaggle dataset page](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis), and review the original [Mendeley Data record](https://doi.org/10.17632/8gx2fvg2k6.5) for publication and attribution information.
 
@@ -307,7 +307,7 @@ data/raw/
 
 Do not add these files to Git. The repository's `.gitignore` is designed to keep raw, local-only, and generated data out of the public source release.
 
-### 9.6 Execute the notebooks
+### 9.4 Execute the notebooks
 
 Open JupyterLab from the repository root:
 
@@ -324,7 +324,7 @@ The notebooks use the `project_paths.py` file to find relative paths inside the 
 
 Find instructions on how to reproduce this particular stage of the notebook execution process in the following file: [`docs/stage7/reproducibility_guide.md`](docs/stage7/reproducibility_guide.md).
 
-### 9.7 Reproducibility notes
+### 9.5 Reproducibility notes
 
 Dependencies and environment snapshot is included in the repository. Reproducibility depends on the use of the same version of the dataset, input files, notebook execution sequence, assumptions made and software environment.
 
