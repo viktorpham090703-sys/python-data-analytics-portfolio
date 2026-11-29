@@ -1,5 +1,3 @@
-# Data Governance and Local Data Setup
-
 # Data Governance and Local Data Preparation
 
 ## 1. Data Provenance
