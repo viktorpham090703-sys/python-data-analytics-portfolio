@@ -8,19 +8,19 @@ A reproducible, notebook-based analytics portfolio built around the DataCo suppl
 
 | Stage | Notebook | Main purpose |
 |---|---|---|
-| Day 1 | `01_data_quality_profile.ipynb` | Profile the source dataset, inspect schema, missingness, duplicates, and data consistency. |
-| Day 2 | `02_data_cleaning_and_model_tables.ipynb` | Clean source data and prepare local analytical model tables. |
-| Day 3 | `03_exploratory_data_analysis.ipynb` | Explore demand, product, market, delivery, and profitability patterns; export aggregate EDA tables locally. |
-| Day 4 | `04_demand_forecasting.ipynb` | Build market-level demand forecasting inputs, baseline forecasts, validation, and distribution diagnostics. |
-| Day 5 | `05_structural_break_investigation.ipynb` | Investigate structural changes and prepare product-level forecasting handoff tables. |
-| Day 6 | `06_forecasting_input_audit.ipynb` | Audit forecasting inputs and eligibility. |
-| Day 6 | `07_temporal_feature_engineering.ipynb` | Engineer temporal features and train statistical / machine-learning forecasting models. |
-| Day 6 | `08_recursive_fixed_origin_ml_forecasting.ipynb` | Generate recursive fixed-origin machine-learning forecasts. |
-| Day 6 | `09_ml_forecast_distribution_audit.ipynb` | Evaluate forecast distributions, coverage, and concentration. |
-| Day 6 | `10_ml_product_level_diagnostics.ipynb` | Diagnose product-level forecast behavior and demand profiles. |
-| Day 6 | `11_intermittent_demand_forecasting.ipynb` | Model and evaluate intermittent-demand products. |
-| Day 6 | `12_unified_model_benchmark.ipynb` | Consolidate forecasts and compare models using a unified benchmark. |
-| Day 7 | `13_inventory_optimization.ipynb` | Translate demand and forecast outputs into inventory policies, safety stock, reorder points, and scenario analysis. |
+| Stage 1 | `01_data_quality_profile.ipynb` | Profile the source dataset, inspect schema, missingness, duplicates, and data consistency. |
+| Stage 2 | `02_data_cleaning_and_model_tables.ipynb` | Clean source data and prepare local analytical model tables. |
+| Stage 3 | `03_exploratory_data_analysis.ipynb` | Explore demand, product, market, delivery, and profitability patterns; export aggregate EDA tables locally. |
+| Stage 4 | `04_demand_forecasting.ipynb` | Build market-level demand forecasting inputs, baseline forecasts, validation, and distribution diagnostics. |
+| Stage 5 | `05_structural_break_investigation.ipynb` | Investigate structural changes and prepare product-level forecasting handoff tables. |
+| Stage 6 | `06_forecasting_input_audit.ipynb` | Audit forecasting inputs and eligibility. |
+| Stage 6 | `07_temporal_feature_engineering.ipynb` | Engineer temporal features and train statistical / machine-learning forecasting models. |
+| Stage 6 | `08_recursive_fixed_origin_ml_forecasting.ipynb` | Generate recursive fixed-origin machine-learning forecasts. |
+| Stage 6 | `09_ml_forecast_distribution_audit.ipynb` | Evaluate forecast distributions, coverage, and concentration. |
+| Stage 6 | `10_ml_product_level_diagnostics.ipynb` | Diagnose product-level forecast behavior and demand profiles. |
+| Stage 6 | `11_intermittent_demand_forecasting.ipynb` | Model and evaluate intermittent-demand products. |
+| Stage 6 | `12_unified_model_benchmark.ipynb` | Consolidate forecasts and compare models using a unified benchmark. |
+| Stage 7 | `13_inventory_optimization.ipynb` | Translate demand and forecast outputs into inventory policies, safety stock, reorder points, and scenario analysis. |
 
 Run the notebooks in numerical order. Later notebooks depend on artifacts produced by earlier stages.
 

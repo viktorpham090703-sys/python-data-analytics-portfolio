@@ -1,4 +1,4 @@
-# Day 7 — Inventory Planning, Forecast Risk & Scenario Analysis
+# Stage 7 — Inventory Planning, Forecast Risk & Scenario Analysis
 
 ## 1. Project Overview
 
@@ -203,11 +203,11 @@ documentation, and reproducibility checks before publication.
 
 The analytical outputs are stored under:
 
-`data/processed/day7_working/`
+`data/processed/stage7_working/`
 
 The notebook used for this workflow is:
 
 `notebooks/13_inventory_optimization.ipynb`
 
 Refer to the methodology, assumptions, data dictionary, and execution
-guide in `docs/day7/` before reproducing or extending the analysis.
+guide in `docs/stage7/` before reproducing or extending the analysis.

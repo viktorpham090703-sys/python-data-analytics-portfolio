@@ -1,4 +1,4 @@
-# Day 7 — Analytical Methodology
+# Stage 7 — Analytical Methodology
 
 ## 1. Analytical Objective
 

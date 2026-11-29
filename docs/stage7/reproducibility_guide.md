@@ -1,4 +1,4 @@
-# Day 7 — Reproducibility Guide
+# Stage 7 — Reproducibility Guide
 
 ## 1. Project Environment
 
@@ -28,37 +28,37 @@ Notebook 01 also requires the accompanying metadata dictionary at:
 The raw dataset must remain unchanged and local. It is not included
 in the public source repository.
 
-### Required upstream Day 6 artifacts
+### Required upstream Stage 6 artifacts
 
-Day 7 requires the following eight files under
-`data/processed/day6_final/`:
+Stage 7 requires the following eight files under
+`data/processed/stage6_final/`:
 
-1. `day6_unified_forecasts.csv`
-2. `day6_unified_evaluation_detail.csv`
-3. `day6_unified_overall_metrics.csv`
-4. `day6_unified_monthly_metrics.csv`
-5. `day6_unified_segment_metrics.csv`
-6. `day6_model_selection_decision_matrix.csv`
-7. `day6_forecasting_limitations.csv`
-8. `day6_executive_interpretation.md`
+1. `stage6_unified_forecasts.csv`
+2. `stage6_unified_evaluation_detail.csv`
+3. `stage6_unified_overall_metrics.csv`
+4. `stage6_unified_monthly_metrics.csv`
+5. `stage6_unified_segment_metrics.csv`
+6. `stage6_model_selection_decision_matrix.csv`
+7. `stage6_forecasting_limitations.csv`
+8. `stage6_executive_interpretation.md`
 
 Generate these upstream outputs by completing the preceding project
-workflow (notebooks 01–12) before executing Day 7. The Day 7 notebook
+workflow (notebooks 01–12) before executing Stage 7. The Stage 7 notebook
 checks these required files at startup.
 
-The local Day 6 directory may contain additional supporting artifacts;
+The local Stage 6 directory may contain additional supporting artifacts;
 the eight files above are the minimum dependencies explicitly checked
-by the Day 7 notebook.
+by the Stage 7 notebook.
 
 ## 3. Main Notebook
 
 `notebooks/13_inventory_optimization.ipynb`
 
-This notebook contains the Day 7 inventory planning and scenario analysis.
+This notebook contains the Stage 7 inventory planning and scenario analysis.
 
 ## 4. Execution Sequence
 
-Complete notebooks 01–12 first and verify all eight required Day 6
+Complete notebooks 01–12 first and verify all eight required Stage 6
 final artifacts. Then execute `13_inventory_optimization.ipynb` from
 top to bottom in its intended order.
 
@@ -86,11 +86,11 @@ have been generated.
 
 Working outputs:
 
-`data/processed/day7_working/`
+`data/processed/stage7_working/`
 
 Final deliverables:
 
-`data/processed/day7_final/`
+`data/processed/stage7_final/`
 
 The working directory contains intermediate and analytical CSV artifacts.
 The final directory is reserved for the curated deliverables selected
@@ -121,7 +121,7 @@ current release candidate.
 - Use the same source dataset and analysis periods.
 - Preserve the documented assumptions.
 - Avoid modifying raw input data.
-- Do not overwrite Day 6 outputs.
+- Do not overwrite Stage 6 outputs.
 - Check the notebook's configured paths before execution.
 - Record Python and package versions for future comparison.
 - Investigate any differences in row counts, metrics, or audit results.

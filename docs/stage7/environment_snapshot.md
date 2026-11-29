@@ -1,4 +1,4 @@
-# Day 7 — Environment Snapshot
+# Stage 7 — Environment Snapshot
 
 - Python version: `3.14.7`
 - Platform: `macOS-26.6-arm64-arm-64bit-Mach-O`

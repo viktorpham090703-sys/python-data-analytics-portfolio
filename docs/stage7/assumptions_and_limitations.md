@@ -1,4 +1,4 @@
-# Day 7 — Assumptions, Evidence and Limitations Register
+# Stage 7 — Assumptions, Evidence and Limitations Register
 
 ## 1. Purpose
 

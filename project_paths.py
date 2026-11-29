@@ -57,28 +57,28 @@ CLEAN_ORDER_ITEMS_FILE = (
 
 
 # ============================================================
-# 5. DAY 5 — FORECASTING PREPARATION
+# 5. STAGE 5 — FORECASTING PREPARATION
 # ============================================================
 
-DAY5_FINAL_DIR = PROCESSED_DIR / "day5_final"
-
-
-# ============================================================
-# 6. DAY 6 — FORECASTING AND MODEL BENCHMARKING
-# ============================================================
-
-DAY6_WORKING_DIR = PROCESSED_DIR / "day6_working"
-
-DAY6_FINAL_DIR = PROCESSED_DIR / "day6_final"
+STAGE5_FINAL_DIR = PROCESSED_DIR / "stage5_final"
 
 
 # ============================================================
-# 7. DAY 7 — INVENTORY OPTIMIZATION
+# 6. STAGE 6 — FORECASTING AND MODEL BENCHMARKING
 # ============================================================
 
-DAY7_WORKING_DIR = PROCESSED_DIR / "day7_working"
+STAGE6_WORKING_DIR = PROCESSED_DIR / "stage6_working"
 
-DAY7_FINAL_DIR = PROCESSED_DIR / "day7_final"
+STAGE6_FINAL_DIR = PROCESSED_DIR / "stage6_final"
+
+
+# ============================================================
+# 7. STAGE 7 — INVENTORY OPTIMIZATION
+# ============================================================
+
+STAGE7_WORKING_DIR = PROCESSED_DIR / "stage7_working"
+
+STAGE7_FINAL_DIR = PROCESSED_DIR / "stage7_final"
 
 
 # ============================================================
@@ -87,7 +87,7 @@ DAY7_FINAL_DIR = PROCESSED_DIR / "day7_final"
 
 MODELS_DIR = PROJECT_ROOT / "models"
 
-DAY6_MODELS_DIR = MODELS_DIR / "day6"
+STAGE6_MODELS_DIR = MODELS_DIR / "stage6"
 
 OUTPUTS_DIR = PROJECT_ROOT / "outputs"
 
@@ -98,7 +98,7 @@ OUTPUTS_DIR = PROJECT_ROOT / "outputs"
 
 DOCS_DIR = PROJECT_ROOT / "docs"
 
-DAY7_DOCS_DIR = DOCS_DIR / "day7"
+STAGE7_DOCS_DIR = DOCS_DIR / "stage7"
 
 
 # ============================================================

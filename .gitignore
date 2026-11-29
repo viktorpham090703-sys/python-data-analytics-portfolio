@@ -44,5 +44,5 @@ Untitled.ipynb
 # Local pre-deployment notebook backups
 *.pre-deploy-backup.ipynb
 
-# Local checksum inventory for unbundled Day 7 data outputs
-/docs/day7/day7_artifact_checksums.csv
+# Local checksum inventory for unbundled Stage 7 data outputs
+/docs/stage7/stage7_artifact_checksums.csv
