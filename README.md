@@ -38,7 +38,7 @@ This is a portfolio project and decision support system. It is **not** an invent
 - **Create an analytical dataset:** Create a tabular representation of the transactional data and monthly requirements for the products.
 - **Demand behavior analysis:** Analyze the patterns and products properties and even the structural changes to improve the forecasting accuracy.
 - **Analyze of different approaches to forecasting:** Develop of several methods, including baseline, statistical, and machine learning models.
-- **Forecast transformation into planning da:**. Analyze the demand segmentation and forecast to estimate the required inventory.
+- **Forecast transformation into planning data:**. Analyze the demand segmentation and forecast to estimate the required inventory.
 
 ## 3. Dataset and Data Governance
 
