@@ -177,7 +177,7 @@ Performance of the forecasting model is evaluated for the held-out period from J
 
 Metrics like portfolio WAPE and mean SKU WAPE cannot be used interchangeably. The former is weighted and considers proportion of actual demand for the products, while the latter is unweighted and is highly sensitive to the products having small denominators for the actual demand.
 
-###v5.2 Stage 6 results confirmation
+### 5.2 Stage 6 results confirmation
 
 WAPE metrics confirmed during the Stage 6 analysis:
 
