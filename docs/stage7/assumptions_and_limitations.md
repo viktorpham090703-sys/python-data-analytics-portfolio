@@ -47,13 +47,18 @@ sales cannot be confirmed as unconstrained demand.
 ### 4.2 ABC classification
 
 ABC classification is based on demand volume, not annual consumption
-value. Financial importance may differ if unit costs vary substantially
-between products.
+value. The operational thresholds are A when Prior_Cumulative_Share < 0.80,
+B when 0.80 <= Prior_Cumulative_Share < 0.95, and C otherwise. The product
+crossing a cumulative threshold remains in the class being completed.
+Financial importance may differ if unit costs vary substantially between
+products.
 
 ### 4.3 XYZ classification
 
 The XYZ result reflects monthly demand variability over the training
-period. It does not prove stability at other time frequencies.
+period. X is defined as CV <= 0.50, Y as 0.50 < CV <= 1.00, and Z as CV > 1.00.
+CV uses the sample standard deviation (ddof=1) divided by mean monthly
+demand. It does not prove stability at daily or weekly frequencies.
 
 ### 4.4 Forecast performance
 

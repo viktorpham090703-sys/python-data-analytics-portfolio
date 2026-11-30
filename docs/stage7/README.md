@@ -71,8 +71,8 @@ and lost-sales information are unavailable.
 
 ### 4.2 ABC-XYZ segmentation
 
-- ABC classification uses historical demand volume as a proxy.
-- XYZ classification uses monthly demand variability.
+- ABC classification uses historical demand volume with prior cumulative demand-share thresholds: A below 80%, B below 95%, and C for the remaining products.
+- XYZ classification uses monthly demand variability: X at CV <= 0.50, Y at 0.50 < CV <= 1.00, and Z above 1.00.
 - The analysis identifies product concentration and variability patterns.
 
 Important: ABC is not based on annual consumption value because unit
@@ -91,9 +91,10 @@ Evaluation metrics include:
 - Absolute forecast error
 - Segment-level error contribution
 
-Portfolio WAPE is calculated as total absolute error divided by total
-actual demand. Mean SKU WAPE is an unweighted average across products;
-these metrics are not interchangeable.
+Portfolio WAPE is calculated over product-month evaluation
+observations as total absolute error divided by total actual demand.
+Mean SKU WAPE is an unweighted average across products; these metrics
+are not interchangeable.
 
 ### 4.4 Inventory parameter design
 
@@ -133,16 +134,16 @@ before implementation.
 
 ### Demand concentration
 
-- ABC-A: 8 products, approximately 83.86% of training demand.
+- ABC-A: 8 products, approximately 83.87% of training demand.
 - ABC-B: 27 products, approximately 11.18%.
-- ABC-C: 19 products, approximately 4.96%.
+- ABC-C: 19 products, approximately 4.95%.
 
 ### Forecast evaluation
 
-- Portfolio WAPE: approximately 13.82%.
-- ABC-A mean SKU WAPE: approximately 4.78%.
-- ABC-B mean SKU WAPE: approximately 186.18%.
-- ABC-C mean SKU WAPE: approximately 164.89%.
+- Portfolio WAPE: approximately 13.63%.
+- ABC-A mean SKU WAPE: approximately 4.65%.
+- ABC-B mean SKU WAPE: approximately 183.98%.
+- ABC-C mean SKU WAPE: approximately 168.01%.
 
 Mean SKU WAPE is unweighted and should not be confused with portfolio WAPE.
 

@@ -7,6 +7,7 @@
 |---|---|
 | `pandas` | `2.3.3` |
 | `numpy` | `2.5.5` |
-| `jupyter` | `1.1.1` |
-| `notebook` | `7.6.5` |
+| `jupyter` | `Not installed / unavailable` |
+| `jupyterlab` | `4.6.6` |
+| `notebook` | `Not installed / unavailable` |
 | `ipykernel` | `6.31.0` |

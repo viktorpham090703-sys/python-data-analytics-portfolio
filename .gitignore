@@ -46,3 +46,7 @@ Untitled.ipynb
 
 # Local checksum inventory for unbundled Stage 7 data outputs
 /docs/stage7/stage7_artifact_checksums.csv
+# Explicit local data symlink and recovery notebook exclusions
+/data/raw
+/data/raw/**
+/notebooks/13_inventory_optimization.pre_classification_recovery_*.ipynb

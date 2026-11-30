@@ -21,12 +21,16 @@ Expected raw dataset:
 
 `data/raw/DataCoSupplyChainDataset.csv`
 
-Notebook 01 also requires the accompanying metadata dictionary at:
-
-`data/raw/DescriptionDataCoSupplyChain.csv`
-
 The raw dataset must remain unchanged and local. It is not included
 in the public source repository.
+
+### Additional upstream metadata input for Notebook 01
+
+Notebook 01 also requires
+`data/raw/DescriptionDataCoSupplyChain.csv` as its source metadata
+dictionary when reproducing the complete notebooks 01–12 workflow.
+This is an upstream dependency for Notebook 01, not a direct input
+to Notebook 13 (Stage 7).
 
 ### Required upstream Stage 6 artifacts
 

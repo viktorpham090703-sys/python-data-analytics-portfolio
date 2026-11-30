@@ -17,8 +17,8 @@
 | `stage7_abc_forecast_risk_summary.csv` | 3 | 12 |
 | `stage7_abc_xyz_product_classification.csv` | 54 | 22 |
 | `stage7_business_insights_audit.csv` | 10 | 3 |
-| `stage7_dataset_validation.csv` | 11 | 2 |
-| `stage7_forecast_evaluation_panel.csv` | 486 | 7 |
+| `stage7_dataset_validation.csv` | 19 | 2 |
+| `stage7_forecast_evaluation_panel.csv` | 486 | 8 |
 | `stage7_forecast_risk_diagnostics_audit.csv` | 10 | 3 |
 | `stage7_forecast_risk_tier_summary.csv` | 2 | 8 |
 | `stage7_forecast_stress_scenario_register.csv` | 10 | 5 |
@@ -56,7 +56,7 @@
 | `stage7_service_level_scenarios.csv` | 9 | 4 |
 | `stage7_sku_forecast_risk_diagnostics.csv` | 54 | 38 |
 | `stage7_sku_management_prioritization.csv` | 54 | 50 |
-| `stage7_training_demand_panel.csv` | 1296 | 8 |
+| `stage7_training_demand_panel.csv` | 1296 | 9 |
 | `stage7_training_zero_demand_profile.csv` | 24 | 5 |
 
 ## 3. Documentation Files

@@ -53,7 +53,18 @@ C_i =
 
 where \(V_i\) is the training-period demand volume of product \(i\).
 
-ABC categories are assigned using cumulative demand-volume thresholds.
+ABC classes are assigned using prior cumulative demand share:
+
+- Class A: Prior_Cumulative_Share < 0.80.
+- Class B: 0.80 <= Prior_Cumulative_Share < 0.95.
+- Class C: Prior_Cumulative_Share >= 0.95.
+
+Products are ranked by total training-period demand in descending order.
+Product Card Id in ascending order is used as a deterministic tie-breaker.
+
+The prior cumulative share is measured before adding the current product.
+Therefore, the product that crosses the 80% or 95% threshold remains in
+the class whose threshold it crosses.
 
 This is a volume-based ABC proxy, not a consumption-value classification.
 
@@ -70,10 +81,19 @@ where:
 - \(\sigma_i\) is the standard deviation of monthly demand.
 - \(\mu_i\) is the mean monthly demand.
 
-The classification uses the project's predefined CV thresholds.
+XYZ classification uses the following coefficient-of-variation rules:
 
-All 54 products were classified as X under the monthly variability
-classification used in this analysis.
+- Class X: CV <= 0.50.
+- Class Y: 0.50 < CV <= 1.00.
+- Class Z: CV > 1.00.
+
+The standard deviation is the sample standard deviation (ddof=1) of
+monthly demand during the training period. CV is calculated as sample
+standard deviation divided by mean monthly demand.
+
+All 54 products were classified as X under the stated monthly
+variability thresholds. This result is specific to the training period
+and the monthly aggregation used in this analysis.
 
 This does not establish that demand is stable at daily or weekly
 frequencies.
@@ -83,23 +103,23 @@ frequencies.
 The historical-mean baseline forecast is calculated from the training
 period and evaluated over January–September 2017.
 
-For product \(i\), let actual demand be \(A_i\) and forecast demand be
-\(F_i\), aggregated over the evaluation period.
+For each evaluated product-month record \(k=(i,t)\), let actual
+demand be \(A_k\) and forecast demand be \(F_k\).
 
 ### 4.1 Absolute error
 
 \[
-AE_i = |F_i-A_i|
+AE_k = |F_k-A_k|
 \]
 
 ### 4.2 Signed error and bias
 
 \[
-SE_i = F_i-A_i
+SE_k = F_k-A_k
 \]
 
 \[
-Bias_i = \frac{F_i-A_i}{A_i}
+Bias_k = \frac{F_k-A_k}{A_k}
 \]
 
 A positive bias indicates over-forecasting relative to observed sales.
@@ -108,25 +128,27 @@ A positive bias indicates over-forecasting relative to observed sales.
 
 \[
 WAPE =
-\frac{\sum_i |F_i-A_i|}
-{\sum_i A_i}
+\frac{\sum_{k=1}^{n}|F_k-A_k|}
+{\sum_{k=1}^{n}A_k}
 \]
 
 ### 4.4 MAE and RMSE
 
 \[
-MAE = \frac{1}{n}\sum_{i=1}^{n}|F_i-A_i|
+MAE = \frac{1}{n}\sum_{k=1}^{n}|F_k-A_k|
 \]
 
 \[
 RMSE =
 \sqrt{
-\frac{1}{n}\sum_{i=1}^{n}(F_i-A_i)^2
+\frac{1}{n}\sum_{k=1}^{n}(F_k-A_k)^2
 }
 \]
 
-Portfolio WAPE is a ratio of aggregated errors. Mean SKU WAPE is an
-unweighted average of product-level WAPE values.
+Portfolio WAPE is calculated across product-month observations. For this
+evaluation, the expected panel contains 486 observations across
+54 products and 9 months. Mean SKU WAPE is a separate, unweighted
+average of product-level WAPE values.
 
 ## 5. Inventory Parameter Design
 
